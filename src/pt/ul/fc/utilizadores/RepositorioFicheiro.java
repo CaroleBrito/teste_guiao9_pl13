@@ -8,7 +8,7 @@ public class RepositorioFicheiro {
         contarTransportadora();
         // Atencao: isto chama a versao lenta (de depuracao). Se
         // ninguem mudar isto, o programa fica muito lento.
-        CoordenadorRelatorio.contarHistorico();
+        CoordenadorRelatorio.contarHistorico(true);
     }
 
     public static void contarTransportadora() {

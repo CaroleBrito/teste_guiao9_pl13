@@ -37,6 +37,6 @@ public class ServicoCatalogo {
     public static void filtrarMensagem() {
         System.out.println("A filtrar mensagem");
         // Esta espera só foi posta para testes. É para pôr a 0 antes de entregar.
-        GestorEncomenda.escreverFatura(1000 * 5);
+        GestorEncomenda.escreverFatura(0);
     }
 }
